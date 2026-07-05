@@ -1,0 +1,1 @@
+{"version":2,"defects":[],"times":{"CryptoVaultTest::testEncryptionAndDecryption":0.002,"CryptoVaultTest::testTamperedCiphertextThrowsException":0.001,"AuthTest::testPasswordHashIntegrity":0.49}}
